@@ -78,9 +78,9 @@ if st.session_state.page == "Home":
     st.markdown('<div style="text-align: center; font-size:16px; font-weight:bold; color:#ffaaff; ">Authors</div>', unsafe_allow_html=True)
     st.markdown("""
         <div style="text-align: center; font-size: 14px;">
-        Angkon Deb<sup>1</sup>, Rudra Roy<sup>2</sup>, Celia Shahnaz<sup>3</sup>, Wei-ping Zhu<sup>4</sup>, and M. Omair Ahmad<sup>5</sup>  
+        Angkon Deb<sup>1</sup>, Rudra Roy<sup>2</sup>, Celia Shahnaz<sup>3</sup>  
         <br><sup>1, 2, 3</sup> Department of EEE, BUET, Dhaka, Bangladesh  
-        <br><sup>4, 5</sup> Department of ECE, Concordia University, Montreal, Canada
+       
         </div>
     """, unsafe_allow_html=True)
 
